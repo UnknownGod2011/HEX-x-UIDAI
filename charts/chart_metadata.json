@@ -1,0 +1,39 @@
+{
+  "generation_timestamp": "2026-01-06T14:40:00.872010",
+  "total_charts": 27,
+  "chart_files": [
+    "charts/demographic_trend_dashboard.png",
+    "charts/demographic_interactive_trends.html",
+    "charts/demographic_seasonal_patterns.png",
+    "charts/demographic_growth_analysis.png",
+    "charts/demographic_geographic_dashboard.png",
+    "charts/demographic_clustering_analysis.png",
+    "charts/demographic_district_analysis.png",
+    "charts/demographic_correlation_matrix.png",
+    "charts/demographic_anomaly_overview.png",
+    "charts/enrolment_trend_dashboard.png",
+    "charts/enrolment_interactive_trends.html",
+    "charts/enrolment_seasonal_patterns.png",
+    "charts/enrolment_growth_analysis.png",
+    "charts/enrolment_geographic_dashboard.png",
+    "charts/enrolment_clustering_analysis.png",
+    "charts/enrolment_district_analysis.png",
+    "charts/enrolment_correlation_matrix.png",
+    "charts/enrolment_anomaly_overview.png",
+    "charts/biometric_trend_dashboard.png",
+    "charts/biometric_interactive_trends.html",
+    "charts/biometric_seasonal_patterns.png",
+    "charts/biometric_growth_analysis.png",
+    "charts/biometric_geographic_dashboard.png",
+    "charts/biometric_clustering_analysis.png",
+    "charts/biometric_district_analysis.png",
+    "charts/biometric_correlation_matrix.png",
+    "charts/biometric_anomaly_overview.png"
+  ],
+  "chart_types": {
+    "temporal_trends": 6,
+    "geographic": 9,
+    "correlations": 3,
+    "anomalies": 3
+  }
+}

@@ -1,0 +1,1503 @@
+{
+  "demographic": {
+    "temporal_trends": {
+      "data_type": "demographic",
+      "analysis_timestamp": "2026-01-06T14:39:12.399749",
+      "date_range": {
+        "start": "2025-03-01T00:00:00",
+        "end": "2025-12-29T00:00:00",
+        "days": 303
+      },
+      "daily_trends": {
+        "demo_age_5_17": {
+          "slope": -799.9460246360583,
+          "r_squared": 0.08551168220375573,
+          "p_value": 0.004032587218807643,
+          "trend_direction": "decreasing",
+          "significance": "significant"
+        },
+        "demo_age_17_": {
+          "slope": -6760.0596444568855,
+          "r_squared": 0.060181577234256524,
+          "p_value": 0.016567798193984705,
+          "trend_direction": "decreasing",
+          "significance": "significant"
+        }
+      },
+      "monthly_trends": {
+        "demo_age_5_17": {
+          "average_mom_change_percent": 30.084422336929798,
+          "volatility": 86.11985352614815,
+          "max_increase": 222.5274556721271,
+          "max_decrease": -83.36770169280928
+        },
+        "demo_age_17_": {
+          "average_mom_change_percent": 40.84867354870182,
+          "volatility": 111.3280822232383,
+          "max_increase": 306.15263672483815,
+          "max_decrease": -89.45853184711031
+        }
+      },
+      "seasonal_patterns": {
+        "demo_age_5_17": {
+          "weekly_pattern": {
+            "values": {
+              "0": 25648.428571428572,
+              "1": 44579.666666666664,
+              "2": 25116.615384615383,
+              "3": 34211.5,
+              "4": 29866.153846153848,
+              "5": 75181.42857142857,
+              "6": 26971.416666666668
+            },
+            "peak_day": 5,
+            "low_day": 2,
+            "variation_coefficient": 0.4816393362934089
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 721108.0,
+              "4": 119936.0,
+              "5": 123211.0,
+              "6": 122903.0,
+              "7": 195587.0,
+              "9": 31541.2,
+              "10": 20372.333333333332,
+              "11": 25716.125,
+              "12": 25008.89285714286
+            },
+            "peak_month": 3,
+            "low_month": 10,
+            "variation_coefficient": 1.4386971139483282
+          }
+        },
+        "demo_age_17_": {
+          "weekly_pattern": {
+            "values": {
+              "0": 255244.7142857143,
+              "1": 366691.4,
+              "2": 248434.84615384616,
+              "3": 296084.5714285714,
+              "4": 288551.6153846154,
+              "5": 747660.7857142857,
+              "6": 194307.33333333334
+            },
+            "peak_day": 5,
+            "low_day": 6,
+            "variation_coefficient": 0.5440354907542188
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 7469044.0,
+              "4": 787346.0,
+              "5": 816557.0,
+              "6": 918041.0,
+              "7": 1315305.0,
+              "9": 267107.45,
+              "10": 192568.77777777778,
+              "11": 269451.4583333333,
+              "12": 229186.75
+            },
+            "peak_month": 3,
+            "low_month": 10,
+            "variation_coefficient": 1.7045740705706014
+          }
+        }
+      },
+      "growth_rates": {
+        "demo_age_5_17": {
+          "monthly_growth_rate_percent": -63.159297992700644,
+          "first_month_avg": 67887.23333333334,
+          "last_month_avg": 25010.133333333335
+        },
+        "demo_age_17_": {
+          "monthly_growth_rate_percent": -61.16977669362294,
+          "first_month_avg": 593710.4666666667,
+          "last_month_avg": 230539.1
+        }
+      }
+    },
+    "geographic_patterns": {
+      "data_type": "demographic",
+      "analysis_timestamp": "2026-01-06T14:39:12.532571",
+      "state_analysis": {
+        "demo_age_5_17": {
+          "top_5_states_by_total": {
+            "48": 603453.0,
+            "30": 289711.0,
+            "7": 285883.0,
+            "45": 242100.0,
+            "3": 227855.0
+          },
+          "top_5_states_by_average": {
+            "17": 14.633895363253162,
+            "8": 5.771484375,
+            "32": 5.565111420612813,
+            "30": 4.815915022358163,
+            "48": 4.5589728480123295
+          },
+          "total_variation": 110024.44232989292,
+          "geographic_concentration": 0.458348053357319
+        },
+        "demo_age_17_": {
+          "top_5_states_by_total": {
+            "48": 5857058.0,
+            "31": 3620598.0,
+            "7": 3352958.0,
+            "53": 2666761.0,
+            "43": 1869716.0
+          },
+          "top_5_states_by_average": {
+            "17": 105.58256880733946,
+            "10": 47.77431649930367,
+            "7": 44.98441021788129,
+            "48": 44.2489612136047,
+            "32": 35.06545961002786
+          },
+          "total_variation": 1087149.7041139589,
+          "geographic_concentration": 0.5262955159747899
+        }
+      },
+      "district_analysis": {
+        "demo_age_5_17": {
+          "top_10_districts": [
+            {
+              "state": "Delhi",
+              "district": "North West Delhi",
+              "value": 27972.0
+            },
+            {
+              "state": "Karnataka",
+              "district": "Bengaluru",
+              "value": 27746.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Thane",
+              "value": 25933.0
+            },
+            {
+              "state": "Gujarat",
+              "district": "Surat",
+              "value": 25207.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Pune",
+              "value": 24139.0
+            },
+            {
+              "state": "Gujarat",
+              "district": "Ahmedabad",
+              "value": 23666.0
+            },
+            {
+              "state": "Telangana",
+              "district": "K.V. Rangareddy",
+              "value": 23415.0
+            },
+            {
+              "state": "Telangana",
+              "district": "Hyderabad",
+              "value": 23089.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "Murshidabad",
+              "value": 21879.0
+            },
+            {
+              "state": "Rajasthan",
+              "district": "Jaipur",
+              "value": 20829.0
+            }
+          ]
+        },
+        "demo_age_17_": {
+          "top_10_districts": [
+            {
+              "state": "Maharashtra",
+              "district": "Pune",
+              "value": 301944.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Thane",
+              "value": 300816.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "South 24 Parganas",
+              "value": 279443.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "Murshidabad",
+              "value": 241150.0
+            },
+            {
+              "state": "Gujarat",
+              "district": "Surat",
+              "value": 232030.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "North 24 Parganas",
+              "value": 199259.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Solapur",
+              "value": 194089.0
+            },
+            {
+              "state": "Karnataka",
+              "district": "Bengaluru",
+              "value": 193576.0
+            },
+            {
+              "state": "Delhi",
+              "district": "North West Delhi",
+              "value": 189933.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "Uttar Dinajpur",
+              "value": 181762.0
+            }
+          ]
+        }
+      },
+      "regional_clusters": {
+        "cluster_0": {
+          "states": [
+            "100000",
+            "Andaman & Nicobar Islands",
+            "Andaman and Nicobar Islands",
+            "Arunachal Pradesh",
+            "BALANAGAR",
+            "Chandigarh",
+            "Chhatisgarh",
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli",
+            "Dadra and Nagar Haveli and Daman and Diu",
+            "Daman & Diu",
+            "Daman and Diu",
+            "Darbhanga",
+            "Goa",
+            "Himachal Pradesh",
+            "Jaipur",
+            "Jammu and Kashmir",
+            "Kerala",
+            "Ladakh",
+            "Lakshadweep",
+            "Madanapalle",
+            "Manipur",
+            "Meghalaya",
+            "Mizoram",
+            "Nagaland",
+            "Nagpur",
+            "Pondicherry",
+            "Puducherry",
+            "Punjab",
+            "Puttenahalli",
+            "Raja Annamalai Puram",
+            "Sikkim",
+            "Tripura",
+            "Uttarakhand",
+            "WESTBENGAL",
+            "West  Bengal",
+            "West Bangal",
+            "West Bengli",
+            "Westbengal",
+            "andhra pradesh",
+            "west Bengal"
+          ],
+          "characteristics": {
+            "demo_age_5_17": 6314.463414634146,
+            "demo_age_17_": 57066.73170731707
+          },
+          "size": 41
+        },
+        "cluster_1": {
+          "states": [
+            "Bihar",
+            "Maharashtra",
+            "West Bengal"
+          ],
+          "characteristics": {
+            "demo_age_5_17": 222476.0,
+            "demo_age_17_": 3213439.0
+          },
+          "size": 3
+        },
+        "cluster_2": {
+          "states": [
+            "Assam",
+            "Chhattisgarh",
+            "Delhi",
+            "Gujarat",
+            "Haryana",
+            "Jharkhand",
+            "Odisha"
+          ],
+          "characteristics": {
+            "demo_age_5_17": 105925.85714285714,
+            "demo_age_17_": 929359.4285714285
+          },
+          "size": 7
+        },
+        "cluster_3": {
+          "states": [
+            "Uttar Pradesh"
+          ],
+          "characteristics": {
+            "demo_age_5_17": 603453.0,
+            "demo_age_17_": 5857058.0
+          },
+          "size": 1
+        },
+        "cluster_4": {
+          "states": [
+            "Andhra Pradesh",
+            "Karnataka",
+            "Madhya Pradesh",
+            "Rajasthan",
+            "Tamil Nadu",
+            "Telangana"
+          ],
+          "characteristics": {
+            "demo_age_5_17": 221075.33333333334,
+            "demo_age_17_": 1442686.1666666667
+          },
+          "size": 6
+        }
+      },
+      "geographic_trends": {}
+    },
+    "correlations": {
+      "data_type": "demographic",
+      "analysis_timestamp": "2026-01-06T14:39:14.617414",
+      "correlation_matrix": {
+        "demo_age_5_17": {
+          "demo_age_5_17": 1.0,
+          "demo_age_17_": 0.8501940598196401
+        },
+        "demo_age_17_": {
+          "demo_age_5_17": 0.8501940598196401,
+          "demo_age_17_": 1.0
+        }
+      },
+      "strong_correlations": [
+        {
+          "variable1": "demo_age_5_17",
+          "variable2": "demo_age_17_",
+          "correlation": 0.8501940598196401,
+          "strength": "strong_positive"
+        }
+      ],
+      "temporal_correlations": {
+        "demo_age_5_17": {
+          "demo_age_5_17": 1.0,
+          "demo_age_17_": 0.9904447993780336
+        },
+        "demo_age_17_": {
+          "demo_age_5_17": 0.9904447993780336,
+          "demo_age_17_": 1.0
+        }
+      }
+    },
+    "anomalies": {
+      "data_type": "demographic",
+      "analysis_timestamp": "2026-01-06T14:39:14.752108",
+      "statistical_outliers": {
+        "demo_age_5_17": {
+          "count": 9157,
+          "percentage": 0.5732321793777893,
+          "threshold_used": 2.5,
+          "max_outlier": 2690.0,
+          "min_outlier": 38.0
+        },
+        "demo_age_17_": {
+          "count": 10982,
+          "percentage": 0.687477972472085,
+          "threshold_used": 2.5,
+          "max_outlier": 16166.0,
+          "min_outlier": 315.0
+        }
+      },
+      "temporal_anomalies": {},
+      "geographic_anomalies": {
+        "demo_age_5_17": {
+          "anomalous_states": [
+            "Uttar Pradesh"
+          ],
+          "count": 1,
+          "values": {
+            "Uttar Pradesh": 603453.0
+          }
+        },
+        "demo_age_17_": {
+          "anomalous_states": [
+            "Bihar",
+            "Maharashtra",
+            "Uttar Pradesh"
+          ],
+          "count": 3,
+          "values": {
+            "Bihar": 3352958.0,
+            "Maharashtra": 3620598.0,
+            "Uttar Pradesh": 5857058.0
+          }
+        }
+      }
+    }
+  },
+  "enrolment": {
+    "temporal_trends": {
+      "data_type": "enrolment",
+      "analysis_timestamp": "2026-01-06T14:39:15.089962",
+      "date_range": {
+        "start": "2025-03-02T00:00:00",
+        "end": "2025-12-31T00:00:00",
+        "days": 304
+      },
+      "daily_trends": {
+        "age_0_5": {
+          "slope": 7.858283371607355,
+          "r_squared": 2.7395378277033884e-05,
+          "p_value": 0.9605070890629267,
+          "trend_direction": "increasing",
+          "significance": "not_significant"
+        },
+        "age_5_17": {
+          "slope": -185.82295824792317,
+          "r_squared": 0.02596098767774305,
+          "p_value": 0.12494063097303834,
+          "trend_direction": "decreasing",
+          "significance": "not_significant"
+        },
+        "age_18_greater": {
+          "slope": -37.56870058412835,
+          "r_squared": 0.04092164264837491,
+          "p_value": 0.05313510228380241,
+          "trend_direction": "decreasing",
+          "significance": "not_significant"
+        }
+      },
+      "monthly_trends": {
+        "age_0_5": {
+          "average_mom_change_percent": 362.54424554301266,
+          "volatility": 825.1501766245767,
+          "max_increase": 2529.564083457526,
+          "max_decrease": -46.086622819134455
+        },
+        "age_5_17": {
+          "average_mom_change_percent": 166.06601505712442,
+          "volatility": 371.37959838153336,
+          "max_increase": 1133.4233261339093,
+          "max_decrease": -51.13743067657089
+        },
+        "age_18_greater": {
+          "average_mom_change_percent": 74.26446471509975,
+          "volatility": 188.4943201696523,
+          "max_increase": 554.082436334996,
+          "max_decrease": -57.7449977262392
+        }
+      },
+      "seasonal_patterns": {
+        "age_0_5": {
+          "weekly_pattern": {
+            "values": {
+              "0": 41544.0,
+              "1": 60164.642857142855,
+              "2": 37642.846153846156,
+              "3": 34340.153846153844,
+              "4": 34361.72727272727,
+              "5": 29264.916666666668,
+              "6": 25666.8
+            },
+            "peak_day": 1,
+            "low_day": 6,
+            "variation_coefficient": 0.29910850925837656
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 596.3333333333334,
+              "4": 141154.0,
+              "5": 95342.0,
+              "6": 98943.0,
+              "7": 318352.0,
+              "9": 33180.6,
+              "10": 29814.61111111111,
+              "11": 37095.15,
+              "12": 49156.181818181816
+            },
+            "peak_month": 7,
+            "low_month": 3,
+            "variation_coefficient": 1.0783677308435908
+          }
+        },
+        "age_5_17": {
+          "weekly_pattern": {
+            "values": {
+              "0": 14439.42857142857,
+              "1": 35786.0,
+              "2": 18119.46153846154,
+              "3": 18471.615384615383,
+              "4": 14480.90909090909,
+              "5": 12505.75,
+              "6": 13511.266666666666
+            },
+            "peak_day": 1,
+            "low_day": 5,
+            "variation_coefficient": 0.44423592970030923
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 823.0,
+              "4": 91371.0,
+              "5": 71690.0,
+              "6": 99911.0,
+              "7": 263333.0,
+              "9": 15513.0,
+              "10": 12633.388888888889,
+              "11": 14305.4,
+              "12": 16205.181818181818
+            },
+            "peak_month": 7,
+            "low_month": 3,
+            "variation_coefficient": 1.2803148628043144
+          }
+        },
+        "age_18_greater": {
+          "weekly_pattern": {
+            "values": {
+              "0": 1188.142857142857,
+              "1": 4862.142857142857,
+              "2": 1237.923076923077,
+              "3": 2352.3076923076924,
+              "4": 793.0909090909091,
+              "5": 532.0,
+              "6": 1331.8
+            },
+            "peak_day": 1,
+            "low_day": 5,
+            "variation_coefficient": 0.8438140567009763
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 423.1111111111111,
+              "4": 24913.0,
+              "5": 16584.0,
+              "6": 16880.0,
+              "7": 35183.0,
+              "9": 495.53333333333336,
+              "10": 856.7222222222222,
+              "11": 1222.45,
+              "12": 1305.2727272727273
+            },
+            "peak_month": 7,
+            "low_month": 3,
+            "variation_coefficient": 1.1983916698460608
+          }
+        }
+      },
+      "growth_rates": {
+        "age_0_5": {
+          "monthly_growth_rate_percent": -6.844969630265249,
+          "first_month_avg": 45489.36666666667,
+          "last_month_avg": 42375.63333333333
+        },
+        "age_5_17": {
+          "monthly_growth_rate_percent": -46.6335325647308,
+          "first_month_avg": 28637.833333333332,
+          "last_month_avg": 15283.0
+        },
+        "age_18_greater": {
+          "monthly_growth_rate_percent": -64.87662212248577,
+          "first_month_avg": 3624.366666666667,
+          "last_month_avg": 1273.0
+        }
+      }
+    },
+    "geographic_patterns": {
+      "data_type": "enrolment",
+      "analysis_timestamp": "2026-01-06T14:39:15.154237",
+      "state_analysis": {
+        "age_0_5": {
+          "top_5_states_by_total": {
+            "42": 511727.0,
+            "26": 363244.0,
+            "27": 274274.0,
+            "47": 270397.0,
+            "6": 254911.0
+          },
+          "top_5_states_by_average": {
+            "19": 284.5,
+            "40": 274.0,
+            "14": 10.217469879518072,
+            "26": 7.329082765021589,
+            "29": 5.729200652528548
+          },
+          "total_variation": 110950.1470593428,
+          "geographic_concentration": 0.4820438935362968
+        },
+        "age_5_17": {
+          "top_5_states_by_total": {
+            "42": 473205.0,
+            "6": 327043.0,
+            "26": 115172.0,
+            "36": 110131.0,
+            "47": 90321.0
+          },
+          "top_5_states_by_average": {
+            "19": 172.0,
+            "40": 70.5,
+            "29": 14.434203371397498,
+            "6": 5.58646783505859,
+            "31": 5.051768323936443
+          },
+          "total_variation": 82592.47889036575,
+          "geographic_concentration": 0.6599403383351037
+        },
+        "age_18_greater": {
+          "top_5_states_by_total": {
+            "29": 35078.0,
+            "5": 22555.0,
+            "42": 17699.0,
+            "16": 16063.0,
+            "6": 11799.0
+          },
+          "top_5_states_by_average": {
+            "19": 18.5,
+            "40": 13.5,
+            "0": 10.142857142857142,
+            "29": 9.537248504622077,
+            "5": 0.7347144858138701
+          },
+          "total_variation": 6842.6700706907195,
+          "geographic_concentration": 0.6199252682293857
+        }
+      },
+      "district_analysis": {
+        "age_0_5": {
+          "top_10_districts": [
+            {
+              "state": "West Bengal",
+              "district": "Murshidabad",
+              "value": 30593.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Thane",
+              "value": 28692.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "South 24 Parganas",
+              "value": 24661.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Pune",
+              "value": 23622.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "North 24 Parganas",
+              "value": 21205.0
+            },
+            {
+              "state": "Rajasthan",
+              "district": "Jaipur",
+              "value": 20934.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Sitamarhi",
+              "value": 20358.0
+            },
+            {
+              "state": "Karnataka",
+              "district": "Bengaluru",
+              "value": 20227.0
+            },
+            {
+              "state": "Telangana",
+              "district": "Hyderabad",
+              "value": 19389.0
+            },
+            {
+              "state": "West Bengal",
+              "district": "Uttar Dinajpur",
+              "value": 18040.0
+            }
+          ]
+        },
+        "age_5_17": {
+          "top_10_districts": [
+            {
+              "state": "Uttar Pradesh",
+              "district": "Bahraich",
+              "value": 22132.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Gaya",
+              "value": 19786.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Sitamarhi",
+              "value": 18600.0
+            },
+            {
+              "state": "Bihar",
+              "district": "East Champaran",
+              "value": 18041.0
+            },
+            {
+              "state": "Bihar",
+              "district": "West Champaran",
+              "value": 17772.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Patna",
+              "value": 16758.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Saran",
+              "value": 16040.0
+            },
+            {
+              "state": "Meghalaya",
+              "district": "East Khasi Hills",
+              "value": 14578.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Muzaffarpur",
+              "value": 13854.0
+            },
+            {
+              "state": "Uttar Pradesh",
+              "district": "Sitapur",
+              "value": 13732.0
+            }
+          ]
+        },
+        "age_18_greater": {
+          "top_10_districts": [
+            {
+              "state": "Meghalaya",
+              "district": "East Khasi Hills",
+              "value": 9839.0
+            },
+            {
+              "state": "Meghalaya",
+              "district": "West Khasi Hills",
+              "value": 5259.0
+            },
+            {
+              "state": "Meghalaya",
+              "district": "West Garo Hills",
+              "value": 4532.0
+            },
+            {
+              "state": "Karnataka",
+              "district": "Bengaluru Urban",
+              "value": 3796.0
+            },
+            {
+              "state": "Meghalaya",
+              "district": "West Jaintia Hills",
+              "value": 3793.0
+            },
+            {
+              "state": "Karnataka",
+              "district": "Bengaluru",
+              "value": 3775.0
+            },
+            {
+              "state": "Meghalaya",
+              "district": "Ri Bhoi",
+              "value": 3359.0
+            },
+            {
+              "state": "Bihar",
+              "district": "Sitamarhi",
+              "value": 2694.0
+            },
+            {
+              "state": "Uttar Pradesh",
+              "district": "Bahraich",
+              "value": 2274.0
+            },
+            {
+              "state": "Assam",
+              "district": "Golaghat",
+              "value": 1879.0
+            }
+          ]
+        }
+      },
+      "regional_clusters": {
+        "cluster_0": {
+          "states": [
+            "100000",
+            "Andaman & Nicobar Islands",
+            "Andaman and Nicobar Islands",
+            "Andhra Pradesh",
+            "Arunachal Pradesh",
+            "Chandigarh",
+            "Chhattisgarh",
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli",
+            "Dadra and Nagar Haveli and Daman and Diu",
+            "Daman & Diu",
+            "Daman and Diu",
+            "Delhi",
+            "Goa",
+            "Haryana",
+            "Himachal Pradesh",
+            "Jammu And Kashmir",
+            "Jammu and Kashmir",
+            "Jharkhand",
+            "Kerala",
+            "Ladakh",
+            "Lakshadweep",
+            "Manipur",
+            "Mizoram",
+            "Nagaland",
+            "Odisha",
+            "Pondicherry",
+            "Puducherry",
+            "Punjab",
+            "Sikkim",
+            "Telangana",
+            "The Dadra And Nagar Haveli And Daman And Diu",
+            "Tripura",
+            "Uttarakhand",
+            "WESTBENGAL",
+            "West  Bengal",
+            "West Bangal",
+            "Westbengal",
+            "andhra pradesh"
+          ],
+          "characteristics": {
+            "age_0_5": 22362.69230769231,
+            "age_5_17": 6054.410256410257,
+            "age_18_greater": 524.8974358974359
+          },
+          "size": 39
+        },
+        "cluster_1": {
+          "states": [
+            "Gujarat",
+            "Karnataka",
+            "Madhya Pradesh",
+            "Maharashtra",
+            "Rajasthan",
+            "Tamil Nadu",
+            "West Bengal"
+          ],
+          "characteristics": {
+            "age_0_5": 239433.57142857142,
+            "age_5_17": 76653.57142857143,
+            "age_18_greater": 8408.57142857143
+          },
+          "size": 7
+        },
+        "cluster_2": {
+          "states": [
+            "Bihar"
+          ],
+          "characteristics": {
+            "age_0_5": 254911.0,
+            "age_5_17": 327043.0,
+            "age_18_greater": 11799.0
+          },
+          "size": 1
+        },
+        "cluster_3": {
+          "states": [
+            "Assam",
+            "Meghalaya"
+          ],
+          "characteristics": {
+            "age_0_5": 79521.0,
+            "age_5_17": 58961.5,
+            "age_18_greater": 28816.5
+          },
+          "size": 2
+        },
+        "cluster_4": {
+          "states": [
+            "Uttar Pradesh"
+          ],
+          "characteristics": {
+            "age_0_5": 511727.0,
+            "age_5_17": 473205.0,
+            "age_18_greater": 17699.0
+          },
+          "size": 1
+        }
+      },
+      "geographic_trends": {}
+    },
+    "correlations": {
+      "data_type": "enrolment",
+      "analysis_timestamp": "2026-01-06T14:39:15.392478",
+      "correlation_matrix": {
+        "age_0_5": {
+          "age_0_5": 1.0,
+          "age_5_17": 0.7735476666181821,
+          "age_18_greater": 0.33495790000941394
+        },
+        "age_5_17": {
+          "age_0_5": 0.7735476666181821,
+          "age_5_17": 1.0,
+          "age_18_greater": 0.49271555675576206
+        },
+        "age_18_greater": {
+          "age_0_5": 0.33495790000941394,
+          "age_5_17": 0.49271555675576206,
+          "age_18_greater": 1.0
+        }
+      },
+      "strong_correlations": [
+        {
+          "variable1": "age_0_5",
+          "variable2": "age_5_17",
+          "correlation": 0.7735476666181821,
+          "strength": "strong_positive"
+        }
+      ],
+      "temporal_correlations": {
+        "age_0_5": {
+          "age_0_5": 1.0,
+          "age_5_17": 0.9140115613190926,
+          "age_18_greater": 0.8132585010326872
+        },
+        "age_5_17": {
+          "age_0_5": 0.9140115613190926,
+          "age_5_17": 1.0,
+          "age_18_greater": 0.9115108094890207
+        },
+        "age_18_greater": {
+          "age_0_5": 0.8132585010326872,
+          "age_5_17": 0.9115108094890207,
+          "age_18_greater": 1.0
+        }
+      }
+    },
+    "anomalies": {
+      "data_type": "enrolment",
+      "analysis_timestamp": "2026-01-06T14:39:15.523869",
+      "statistical_outliers": {
+        "age_0_5": {
+          "count": 3493,
+          "percentage": 0.35549304432518913,
+          "threshold_used": 2.5,
+          "max_outlier": 2688.0,
+          "min_outlier": 48.0
+        },
+        "age_5_17": {
+          "count": 2753,
+          "percentage": 0.2801810337896495,
+          "threshold_used": 2.5,
+          "max_outlier": 1812.0,
+          "min_outlier": 39.0
+        },
+        "age_18_greater": {
+          "count": 4165,
+          "percentage": 0.42388449173043596,
+          "threshold_used": 2.5,
+          "max_outlier": 855.0,
+          "min_outlier": 9.0
+        }
+      },
+      "temporal_anomalies": {},
+      "geographic_anomalies": {
+        "age_0_5": {
+          "anomalous_states": [
+            "Madhya Pradesh",
+            "Uttar Pradesh"
+          ],
+          "count": 2,
+          "values": {
+            "Madhya Pradesh": 363244.0,
+            "Uttar Pradesh": 511727.0
+          }
+        },
+        "age_5_17": {
+          "anomalous_states": [
+            "Bihar",
+            "Uttar Pradesh"
+          ],
+          "count": 2,
+          "values": {
+            "Bihar": 327043.0,
+            "Uttar Pradesh": 473205.0
+          }
+        },
+        "age_18_greater": {
+          "anomalous_states": [
+            "Assam",
+            "Meghalaya"
+          ],
+          "count": 2,
+          "values": {
+            "Assam": 22555.0,
+            "Meghalaya": 35078.0
+          }
+        }
+      }
+    }
+  },
+  "biometric": {
+    "temporal_trends": {
+      "data_type": "biometric",
+      "analysis_timestamp": "2026-01-06T14:39:15.922069",
+      "date_range": {
+        "start": "2025-03-01T00:00:00",
+        "end": "2025-12-29T00:00:00",
+        "days": 303
+      },
+      "daily_trends": {
+        "bio_age_5_17": {
+          "slope": -13690.377919645898,
+          "r_squared": 0.15316339846388724,
+          "p_value": 0.0001492376561496277,
+          "trend_direction": "decreasing",
+          "significance": "significant"
+        },
+        "bio_age_17_": {
+          "slope": -15306.694109635682,
+          "r_squared": 0.15352057705585737,
+          "p_value": 0.00014637298948367636,
+          "trend_direction": "decreasing",
+          "significance": "significant"
+        }
+      },
+      "monthly_trends": {
+        "bio_age_5_17": {
+          "average_mom_change_percent": 6.644493848171189,
+          "volatility": 31.14564331271624,
+          "max_increase": 63.831231747257135,
+          "max_decrease": -42.41332834609198
+        },
+        "bio_age_17_": {
+          "average_mom_change_percent": 2.0449589406836925,
+          "volatility": 28.93751022962938,
+          "max_increase": 56.28282890946553,
+          "max_decrease": -43.926716861597704
+        }
+      },
+      "seasonal_patterns": {
+        "bio_age_5_17": {
+          "weekly_pattern": {
+            "values": {
+              "0": 144113.2142857143,
+              "1": 744755.9333333333,
+              "2": 151700.72727272726,
+              "3": 453213.0,
+              "4": 177100.91666666666,
+              "5": 447027.53846153844,
+              "6": 433689.54545454547
+            },
+            "peak_day": 1,
+            "low_day": 0,
+            "variation_coefficient": 0.606272835647972
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 3733578.0,
+              "4": 4356896.0,
+              "5": 3868247.0,
+              "6": 3710149.0,
+              "7": 4499057.0,
+              "9": 177252.25,
+              "10": 113415.16666666667,
+              "11": 167228.55,
+              "12": 167597.65384615384
+            },
+            "peak_month": 7,
+            "low_month": 10,
+            "variation_coefficient": 0.8916676319460359
+          }
+        },
+        "bio_age_17_": {
+          "weekly_pattern": {
+            "values": {
+              "0": 132167.42857142858,
+              "1": 777670.2,
+              "2": 151823.27272727274,
+              "3": 454705.1538461539,
+              "4": 168319.33333333334,
+              "5": 495641.1538461539,
+              "6": 476726.9090909091
+            },
+            "peak_day": 1,
+            "low_day": 0,
+            "variation_coefficient": 0.6314946039247991
+          },
+          "monthly_pattern": {
+            "values": {
+              "3": 4588644.0,
+              "4": 4284783.0,
+              "5": 4011709.0,
+              "6": 4189140.0,
+              "7": 5293495.0,
+              "9": 148411.8,
+              "10": 121790.88888888889,
+              "11": 171304.45,
+              "12": 148055.8076923077
+            },
+            "peak_month": 7,
+            "low_month": 10,
+            "variation_coefficient": 0.9047248321591184
+          }
+        }
+      },
+      "growth_rates": {
+        "bio_age_5_17": {
+          "monthly_growth_rate_percent": -78.88455344160738,
+          "first_month_avg": 809263.3333333334,
+          "last_month_avg": 170879.56666666668
+        },
+        "bio_age_17_": {
+          "monthly_growth_rate_percent": -82.4476164024486,
+          "first_month_avg": 864828.6,
+          "last_month_avg": 151798.03333333333
+        }
+      }
+    },
+    "geographic_patterns": {
+      "data_type": "biometric",
+      "analysis_timestamp": "2026-01-06T14:39:16.007279",
+      "state_analysis": {
+        "bio_age_5_17": {
+          "top_5_states_by_total": {
+            "41": 6076420.0,
+            "26": 3437083.0,
+            "25": 3148670.0,
+            "2": 2181549.0,
+            "5": 2160544.0
+          },
+          "top_5_states_by_average": {
+            "14": 62.08959471766849,
+            "25": 47.69266888821569,
+            "41": 41.29742146828148,
+            "10": 34.49032258064516,
+            "6": 30.892766497461928
+          },
+          "total_variation": 1153241.1496098104,
+          "geographic_concentration": 0.5082491607399506
+        },
+        "bio_age_17_": {
+          "top_5_states_by_total": {
+            "26": 5583627.0,
+            "41": 3290663.0,
+            "25": 2671066.0,
+            "5": 2618424.0,
+            "37": 2418849.0
+          },
+          "top_5_states_by_average": {
+            "14": 83.85120673952642,
+            "8": 57.23222843450479,
+            "10": 52.596774193548384,
+            "25": 40.458436837322026,
+            "26": 38.880759562422966
+          },
+          "total_variation": 1109968.7639422535,
+          "geographic_concentration": 0.4764605330403307
+        }
+      },
+      "district_analysis": {
+        "bio_age_5_17": {
+          "top_10_districts": [
+            {
+              "state": "Maharashtra",
+              "district": "Pune",
+              "value": 277443.0
+            },
+            {
+              "state": "Andhra Pradesh",
+              "district": "Kurnool",
+              "value": 237941.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Nashik",
+              "value": 208401.0
+            },
+            {
+              "state": "Andhra Pradesh",
+              "district": "East Godavari",
+              "value": 198329.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Thane",
+              "value": 198145.0
+            },
+            {
+              "state": "Uttar Pradesh",
+              "district": "Sitapur",
+              "value": 196270.0
+            },
+            {
+              "state": "Andhra Pradesh",
+              "district": "Visakhapatnam",
+              "value": 190687.0
+            },
+            {
+              "state": "Andhra Pradesh",
+              "district": "Guntur",
+              "value": 182870.0
+            },
+            {
+              "state": "Uttar Pradesh",
+              "district": "Allahabad",
+              "value": 174759.0
+            },
+            {
+              "state": "Andhra Pradesh",
+              "district": "Chittoor",
+              "value": 164667.0
+            }
+          ]
+        },
+        "bio_age_17_": {
+          "top_10_districts": [
+            {
+              "state": "Maharashtra",
+              "district": "Thane",
+              "value": 361166.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Nashik",
+              "value": 353492.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Pune",
+              "value": 316149.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Mumbai",
+              "value": 278332.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Jalgaon",
+              "value": 262402.0
+            },
+            {
+              "state": "Gujarat",
+              "district": "Ahmedabad",
+              "value": 236127.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Nagpur",
+              "value": 232553.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Amravati",
+              "value": 229432.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Yavatmal",
+              "value": 229212.0
+            },
+            {
+              "state": "Maharashtra",
+              "district": "Nanded",
+              "value": 214196.0
+            }
+          ]
+        }
+      },
+      "regional_clusters": {
+        "cluster_0": {
+          "states": [
+            "Andaman & Nicobar Islands",
+            "Andaman and Nicobar Islands",
+            "Arunachal Pradesh",
+            "Assam",
+            "Chandigarh",
+            "Chhatisgarh",
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli",
+            "Dadra and Nagar Haveli and Daman and Diu",
+            "Daman & Diu",
+            "Daman and Diu",
+            "Goa",
+            "Himachal Pradesh",
+            "Jammu and Kashmir",
+            "Ladakh",
+            "Lakshadweep",
+            "Manipur",
+            "Meghalaya",
+            "Mizoram",
+            "Nagaland",
+            "Pondicherry",
+            "Puducherry",
+            "Sikkim",
+            "Tamilnadu",
+            "Tripura",
+            "Uttarakhand",
+            "WESTBENGAL",
+            "West  Bengal",
+            "West Bangal",
+            "Westbengal",
+            "andhra pradesh",
+            "west Bengal"
+          ],
+          "characteristics": {
+            "bio_age_5_17": 69569.5,
+            "bio_age_17_": 58203.34375
+          },
+          "size": 32
+        },
+        "cluster_1": {
+          "states": [
+            "Andhra Pradesh",
+            "Bihar",
+            "Madhya Pradesh",
+            "Rajasthan",
+            "Tamil Nadu"
+          ],
+          "characteristics": {
+            "bio_age_5_17": 2335369.6,
+            "bio_age_17_": 2206548.0
+          },
+          "size": 5
+        },
+        "cluster_2": {
+          "states": [
+            "Chhattisgarh",
+            "Delhi",
+            "Gujarat",
+            "Haryana",
+            "Jharkhand",
+            "Karnataka",
+            "Kerala",
+            "Odisha",
+            "Punjab",
+            "Telangana",
+            "West Bengal"
+          ],
+          "characteristics": {
+            "bio_age_5_17": 912725.4545454546,
+            "bio_age_17_": 1184931.4545454546
+          },
+          "size": 11
+        },
+        "cluster_3": {
+          "states": [
+            "Uttar Pradesh"
+          ],
+          "characteristics": {
+            "bio_age_5_17": 6076420.0,
+            "bio_age_17_": 3290663.0
+          },
+          "size": 1
+        },
+        "cluster_4": {
+          "states": [
+            "Maharashtra"
+          ],
+          "characteristics": {
+            "bio_age_5_17": 3437083.0,
+            "bio_age_17_": 5583627.0
+          },
+          "size": 1
+        }
+      },
+      "geographic_trends": {}
+    },
+    "correlations": {
+      "data_type": "biometric",
+      "analysis_timestamp": "2026-01-06T14:39:16.304574",
+      "correlation_matrix": {
+        "bio_age_5_17": {
+          "bio_age_5_17": 1.0,
+          "bio_age_17_": 0.7861355120105555
+        },
+        "bio_age_17_": {
+          "bio_age_5_17": 0.7861355120105555,
+          "bio_age_17_": 1.0
+        }
+      },
+      "strong_correlations": [
+        {
+          "variable1": "bio_age_5_17",
+          "variable2": "bio_age_17_",
+          "correlation": 0.7861355120105555,
+          "strength": "strong_positive"
+        }
+      ],
+      "temporal_correlations": {
+        "bio_age_5_17": {
+          "bio_age_5_17": 1.0,
+          "bio_age_17_": 0.995652012391259
+        },
+        "bio_age_17_": {
+          "bio_age_5_17": 0.995652012391259,
+          "bio_age_17_": 1.0
+        }
+      }
+    },
+    "anomalies": {
+      "data_type": "biometric",
+      "analysis_timestamp": "2026-01-06T14:39:16.453540",
+      "statistical_outliers": {
+        "bio_age_5_17": {
+          "count": 24940,
+          "percentage": 1.4124805741444695,
+          "threshold_used": 2.5,
+          "max_outlier": 8002.0,
+          "min_outlier": 234.0
+        },
+        "bio_age_17_": {
+          "count": 26174,
+          "percentage": 1.4823683459365415,
+          "threshold_used": 2.5,
+          "max_outlier": 7625.0,
+          "min_outlier": 246.0
+        }
+      },
+      "temporal_anomalies": {},
+      "geographic_anomalies": {
+        "bio_age_5_17": {
+          "anomalous_states": [
+            "Uttar Pradesh"
+          ],
+          "count": 1,
+          "values": {
+            "Uttar Pradesh": 6076420.0
+          }
+        },
+        "bio_age_17_": {
+          "anomalous_states": [
+            "Maharashtra"
+          ],
+          "count": 1,
+          "values": {
+            "Maharashtra": 5583627.0
+          }
+        }
+      }
+    }
+  }
+}

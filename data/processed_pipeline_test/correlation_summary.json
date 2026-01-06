@@ -1,0 +1,23 @@
+{
+  "correlation_timestamp": "2026-01-06T13:56:17.291850",
+  "correlation_summary": {
+    "demographic_enrolment": {
+      "mean_correlation": 0.813444381219481,
+      "max_correlation": 0.9048080771245599,
+      "min_correlation": 0.6860260955821766,
+      "strong_correlations": 4
+    },
+    "demographic_biometric": {
+      "mean_correlation": 0.8047748726027815,
+      "max_correlation": 0.8137196266462702,
+      "min_correlation": 0.7886315583709123,
+      "strong_correlations": 4
+    },
+    "enrolment_biometric": {
+      "mean_correlation": 0.6051780407362399,
+      "max_correlation": 0.8538041713324449,
+      "min_correlation": 0.27864242002152007,
+      "strong_correlations": 3
+    }
+  }
+}

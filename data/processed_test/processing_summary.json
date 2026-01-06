@@ -1,0 +1,14 @@
+{
+  "processing_timestamp": "2026-01-06T13:51:18.336055",
+  "datasets_processed": [
+    "merged"
+  ],
+  "total_rows": 984950,
+  "dataset_details": {
+    "merged": {
+      "rows": 984950,
+      "columns": 20,
+      "memory_mb": 241.15471363067627
+    }
+  }
+}
