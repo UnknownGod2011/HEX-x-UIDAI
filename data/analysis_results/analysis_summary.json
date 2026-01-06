@@ -1,0 +1,15 @@
+{
+  "datasets_analyzed": [
+    "demographic",
+    "enrolment",
+    "biometric"
+  ],
+  "total_records_analyzed": 4345700,
+  "analysis_summary": {
+    "temporal_trends": 3,
+    "geographic_patterns": 3,
+    "anomalies_detected": 14,
+    "strong_correlations": 3,
+    "insights_generated": 13
+  }
+}

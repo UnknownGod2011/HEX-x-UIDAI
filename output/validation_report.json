@@ -1,0 +1,191 @@
+{
+  "validation_timestamp": "2026-01-06T13:44:11.142573",
+  "total_datasets": 3,
+  "results": [
+    {
+      "data_type": "demographic",
+      "total_rows": 500000,
+      "validation_timestamp": "2026-01-06T13:44:08.488501",
+      "issues": [],
+      "warnings": [
+        "Unknown states found: ['Jammu & Kashmir', 'andhra pradesh', 'Puttenahalli', 'Daman & Diu', 'west Bengal', 'Pondicherry', 'Dadra & Nagar Haveli', 'WESTBENGAL', 'odisha', 'Dadra and Nagar Haveli', 'WEST BENGAL', 'West Bengli', 'Westbengal', 'West  Bengal', 'Daman and Diu', 'Andaman & Nicobar Islands', 'West bengal', 'West Bangal', 'Orissa', 'Darbhanga', 'ODISHA', 'Chhatisgarh']",
+        "Column 'demo_age_5_17': 39533 statistical outliers (7.9%)",
+        "Column 'demo_age_17_': 50383 statistical outliers (10.1%)"
+      ],
+      "summary": {
+        "total_rows": 500000,
+        "total_columns": 6,
+        "memory_usage_mb": 9.157824516296387,
+        "issues_count": 0,
+        "warnings_count": 3,
+        "column_date": {
+          "dtype": "datetime64[ns]",
+          "missing_count": "0",
+          "unique_count": 95
+        },
+        "column_state": {
+          "dtype": "category",
+          "missing_count": "0",
+          "unique_count": 58
+        },
+        "column_district": {
+          "dtype": "category",
+          "missing_count": "0",
+          "unique_count": 956
+        },
+        "column_pincode": {
+          "dtype": "int32",
+          "missing_count": "0",
+          "unique_count": 19607,
+          "min": 110001.0,
+          "max": 855456.0,
+          "mean": 529213.514372
+        },
+        "column_demo_age_5_17": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 536,
+          "min": 0.0,
+          "max": 2690.0,
+          "mean": 2.875866
+        },
+        "column_demo_age_17_": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 2138,
+          "min": 0.0,
+          "max": 15090.0,
+          "mean": 25.714186
+        }
+      },
+      "is_valid": true,
+      "quality_score": 94.0
+    },
+    {
+      "data_type": "enrolment",
+      "total_rows": 500000,
+      "validation_timestamp": "2026-01-06T13:44:09.405647",
+      "issues": [],
+      "warnings": [
+        "Unknown states found: ['Dadra & Nagar Haveli', 'West Bangal', 'Jammu & Kashmir', 'andhra pradesh', 'Dadra and Nagar Haveli', 'WEST BENGAL', 'Orissa', 'The Dadra And Nagar Haveli And Daman And Diu', 'ODISHA', 'Daman & Diu', 'Jammu And Kashmir', 'Westbengal', 'West  Bengal', 'Andaman & Nicobar Islands', 'Daman and Diu', 'West bengal', '100000', 'Pondicherry']",
+        "Column 'age_0_5': 48993 statistical outliers (9.8%)",
+        "Column 'age_5_17': 74617 statistical outliers (14.9%)"
+      ],
+      "summary": {
+        "total_rows": 500000,
+        "total_columns": 7,
+        "memory_usage_mb": 10.11229133605957,
+        "issues_count": 0,
+        "warnings_count": 3,
+        "column_date": {
+          "dtype": "datetime64[ns]",
+          "missing_count": "0",
+          "unique_count": 56
+        },
+        "column_state": {
+          "dtype": "category",
+          "missing_count": "0",
+          "unique_count": 54
+        },
+        "column_district": {
+          "dtype": "category",
+          "missing_count": "0",
+          "unique_count": 971
+        },
+        "column_pincode": {
+          "dtype": "int32",
+          "missing_count": "0",
+          "unique_count": 19302,
+          "min": 100000.0,
+          "max": 855456.0,
+          "mean": 519204.051054
+        },
+        "column_age_0_5": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 671,
+          "min": 0.0,
+          "max": 2688.0,
+          "mean": 4.040812
+        },
+        "column_age_5_17": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 624,
+          "min": 0.0,
+          "max": 1812.0,
+          "mean": 2.315682
+        },
+        "column_age_18_greater": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 196,
+          "min": 0.0,
+          "max": 855.0,
+          "mean": 0.245558
+        }
+      },
+      "is_valid": true,
+      "quality_score": 94.0
+    },
+    {
+      "data_type": "biometric",
+      "total_rows": 500000,
+      "validation_timestamp": "2026-01-06T13:44:10.252997",
+      "issues": [],
+      "warnings": [
+        "Unknown states found: ['Jammu & Kashmir', 'andhra pradesh', 'Uttaranchal', 'Daman & Diu', 'west Bengal', 'Pondicherry', 'Dadra & Nagar Haveli', 'WESTBENGAL', 'WEST BENGAL', 'Dadra and Nagar Haveli', 'odisha', 'Westbengal', 'West  Bengal', 'Daman and Diu', 'Andaman & Nicobar Islands', 'West bengal', 'West Bangal', 'Orissa', 'ODISHA', 'Chhatisgarh']",
+        "Column 'bio_age_5_17': 75391 statistical outliers (15.1%)",
+        "Column 'bio_age_17_': 81505 statistical outliers (16.3%)"
+      ],
+      "summary": {
+        "total_rows": 500000,
+        "total_columns": 6,
+        "memory_usage_mb": 9.15699291229248,
+        "issues_count": 0,
+        "warnings_count": 3,
+        "column_date": {
+          "dtype": "datetime64[ns]",
+          "missing_count": "0",
+          "unique_count": 24
+        },
+        "column_state": {
+          "dtype": "category",
+          "missing_count": "0",
+          "unique_count": 56
+        },
+        "column_district": {
+          "dtype": "category",
+          "missing_count": "0",
+          "unique_count": 945
+        },
+        "column_pincode": {
+          "dtype": "int32",
+          "missing_count": "0",
+          "unique_count": 19509,
+          "min": 110001.0,
+          "max": 855456.0,
+          "mean": 522548.232572
+        },
+        "column_bio_age_5_17": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 2121,
+          "min": 0.0,
+          "max": 8002.0,
+          "mean": 46.991398
+        },
+        "column_bio_age_17_": {
+          "dtype": "int16",
+          "missing_count": "0",
+          "unique_count": 2212,
+          "min": 0.0,
+          "max": 7625.0,
+          "mean": 50.46258
+        }
+      },
+      "is_valid": true,
+      "quality_score": 94.0
+    }
+  ]
+}
